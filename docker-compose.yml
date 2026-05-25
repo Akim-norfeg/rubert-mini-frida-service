@@ -1,0 +1,6 @@
+services:
+  rubert-mini-frida-service:
+    build: .
+    container_name: rubert-mini-frida-service
+    ports:
+      - "8000:8000"
